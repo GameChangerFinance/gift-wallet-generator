@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Gift Wallets Generator</title>
+    <meta name="title" content="Gift Wallets Generator">
+    <meta name="description" content="Generates and funds Cardano gift wallets in bulk. Ideal for events and classrooms to use QR gift wallets to onboard audiences into Cardano">
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#6d41a1" />
+
+    <!-- 
+        Official GameChanger Wallet library and CLI: https://www.npmjs.com/package/@gamechanger-finance/gc
+    -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@gamechanger-finance/gc@latest/dist/browser.min.js"></script>  
+    <script type="text/javascript" src="/utils.js"></script>  
+    <script type="text/javascript" src="/main.js"></script>  
+    <script type="text/javascript" src="/walletGenerator.js"></script>  
+    <script type="text/javascript" src="/airdrop.js"></script>  
+    <script type="text/javascript" src="/pair.js"></script>  
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+ 
+    <div id="wallet-generator-box" class="box">
+      <h1>Gift Wallets Generator</h1>
+      <div>
+          
+        <div id="form" class="form"></div>
+        <div id="walletsBox" class="centered text-success"></div>                
+        <div id="airdropBox" class="centered text-success"></div>                
+        <pre id="errorBox"  class="errors"></pre>                
+        <pre id="resultBox" class="console">Results will appear here after you continue on the wallet</pre>        
+        <div>
+            <a href="#" id="connectBtn" class="button a-unstyled" onclick="window.open(this.href, 'dapp connection', 'noopener,width=460,height=600'); return false;">
+                Loading....
+            </a>
+        </div>           
+      </div>
+    </div>
+    <div>
+      <p>
+        <a target="_blank" rel="noopener noreferrer" href="https://twitter.com/GameChangerOk"> Twitter</a> | 
+        <a target="_blank" rel="noopener noreferrer" href="https://discord.gg/vpbfyRaDKG"> Discord</a> |
+        <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@gamechanger.finance"> Youtube</a> | 
+        <a target="_blank" rel="noopener noreferrer" href="https://gamechanger.finance"> Website</a> |
+        <a target="_blank" rel="noopener noreferrer" href="https://wallet.gamechanger.finance/doc/api/v2/"> API Documentation</a> |
+        <p><i>Generated with ❤️ by <b><a target="_blank" rel="noopener noreferrer" href="https://wallet.gamechanger.finance/playground"> GameChanger Wallet Playground IDE</a></b> 2024 </i></p>
+    </p>
+    </div>
+    
+</body>
+
+</html>
